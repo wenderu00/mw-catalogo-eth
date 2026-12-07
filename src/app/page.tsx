@@ -248,7 +248,12 @@ export default function Home() {
         ]}
         copyright="// feito com o design system MWDS"
         backToTop={{ href: "#topo" }}
-      />
+      >
+        <p className="max-w-prose text-sm text-ink-muted">
+          Este site não usa cookies. Usa o Microsoft Clarity, que registra cliques, rolagem e uma gravação da navegação, para entender como a página é
+          usada; esses dados vão para a Microsoft.
+        </p>
+      </Footer>
       <TourInicial />
     </>
   );
